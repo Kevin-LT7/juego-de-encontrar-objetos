@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <div class="encabezado">
+            <div>
+                <video src="imagenes/chibi.mp4" autoplay muted loop playsinline poster="imagenes/chibi.mp4" class="video_izquierda"></video>
+            </div>
+            <div>
+                <h1>  ENCUENTRA LOS OBJETOS  </h1>
+            </div>
+            <div>
+                <video src="imagenes/chibi.mp4" autoplay muted loop playsinline poster="imagenes/chibi.mp4" class="video_derecha"></video>
+            </div>
+        </div>
+        <br>
+        <div class="botones">
+            <div id="timer">Tiempo: 20</div>
+            <div><button id="btnComenzar">Comenzar</button></div>
+        </div>
+        <br>
+        <div class="div_imagenes">
+            <div class="div_objetos">
+                <br>
+                <div class="div1"><img src="imagenes/gafas.png" alt="" width="100px"></div>
+                <br>
+                <br>
+                <div class="div2"><img src="imagenes/pato.png" alt="" width="100px"></div>
+                <br>
+                <br>
+                <div class="div3"><img src="imagenes/sombrilla.png" alt="" width="100px"></div>
+                <br>
+                <br>
+                <div class="div4"><img src="imagenes/sandalias .png" alt="" width="100px"></div>
+                <br>
+                <br>
+                <div class="div5"><img src="imagenes/platano .png" alt="" width="100px"></div>
+            </div>
+            <div id="imagen-container">
+                <img class="imagen_principal" src="imagenes/objetos.jpg" usemap="#map1">
+            </div>
+            <map name="map1">
+                <area shape="circle" coords="67,395,25" href="#" onclick="diferencia_encontrada(event,1)">
+                <area shape="circle" coords="373,356,25" href="#" onclick="diferencia_encontrada(event,2)">
+                <area shape="circle" coords="860,355,45" href="#" onclick="diferencia_encontrada(event,3)">
+                <area shape="circle" coords="324,633,35" href="#" onclick="diferencia_encontrada(event,4)">
+                <area shape="circle" coords="512,218,30" href="#" onclick="diferencia_encontrada(event,5)">
+                <area shape="rect" coords="0,0,900,657" href="#" onclick="click_erroneo()">
+            </map>
+        </div>
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

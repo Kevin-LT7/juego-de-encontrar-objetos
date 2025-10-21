@@ -1,0 +1,107 @@
+/*cuerpo de la pagina*/
+body 
+{
+    background: linear-gradient(to right, rgb(0, 0, 0),rgb(179, 200, 41),rgb(0, 0, 0));
+    text-align: center;
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+/*titulo*/
+.encabezado
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: linear-gradient(to right,rgb(255, 255, 255),rgb(255, 255, 255),rgb(255, 255, 255,0.3),rgb(255, 255, 255),rgb(255, 255, 255));
+    border-radius: 15px;
+    padding: 10px;
+}
+h1
+{
+    color: black;
+    font-size: 30px;
+    font-weight: 900;
+}
+.video_izquierda
+{
+    max-width: 80px;
+    float: left;
+}
+.video_derecha
+{
+    max-width: 80px;
+    float: right;
+}
+/*imagenes*/
+.div_imagenes
+{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 150px;
+}
+.div_objetos 
+{
+  padding: 5px;
+    text-align: center;
+    grid-column-start: 2;
+    margin-bottom: 20px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+}
+.imagen_principal
+{
+    grid-column-start: 5;
+    display: block;
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+/*para el script*/
+#imagen-container {
+  position: relative;
+  display: inline-block;
+}
+
+.mark {
+  position: absolute;
+  border: 3px solid rgb(0, 19, 123);
+  border-radius: 50%;
+  background-color: rgba(4, 226, 234, 0.3);
+  pointer-events: none;
+}
+/*tiempo y boton de comenzar*/
+#timer {
+  grid-column-start: 2;
+  display: inline-block;
+  font-size: 25px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 20px;
+  background-color: rgb(255, 255, 255,0.3);
+  padding: 5px;
+  border-radius: 15px;
+  font-weight: 900;
+  border: 2px solid black;
+}
+#btnComenzar 
+{
+  grid-column-start: 5;
+  background-color: rgb(255, 255, 255, 0.3);
+  border: 2px solid black;
+  border-radius: 15px;
+  padding: 5px;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#btnComenzar:hover 
+{
+  background-color: rgb(204, 35, 230);
+  transform: scale(1.05);
+}
+.botones
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
